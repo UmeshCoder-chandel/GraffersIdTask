@@ -1,0 +1,17 @@
+# Ignore all node_modules folders
+node_modules/
+**/node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+backend/node_modules
+frontend/node_modules
